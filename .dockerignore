@@ -1,0 +1,16 @@
+node_modules
+client/node_modules
+server/node_modules
+client/dist
+.git
+*.log
+*.md
+server/analyze-*.js
+server/check-*.js
+server/debug_*.js
+server/extract-images.js
+server/import-sop.js
+server/map-images.js
+server/render-sheet-images.js
+server/verify-steps.js
+server/sheet-image-map.json

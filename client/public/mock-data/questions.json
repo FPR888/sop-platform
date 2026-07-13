@@ -1,0 +1,1031 @@
+﻿{
+    "value":  [
+                  {
+                      "id":  506,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "早班开机时发现设备完全断电——所有指示灯不亮、触摸屏黑屏，经检查供电正常。判断是设备总电源未接通，应操作哪个部件？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "SOP规定VOC开机第一步：将电源开关拧到\"NO\"接通电源。当所有指示灯不亮时，说明总电源未接通，需拧动黄色底座上的红色电源旋钮",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image24.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  50,
+                                                                    "y":  28,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  507,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "设备检修完毕准备重新启动，但开工前安全确认要求必须先切断总电源隔离能量，应操作哪个部件？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "检修后开工前安全确认需切断总电源隔离能量，将红色总电源旋钮旋至OFF位置，确保设备完全断电后方可进行安全检查",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image24.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  50,
+                                                                    "y":  28,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  508,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "设备总电源已接通，但触摸屏仍然黑屏——其他指示灯正常。你判断是工控机未启动，应按下哪个按钮？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "总电源通但触摸屏黑屏、其他灯正常，说明工控机未启动。SOP规定开机第二步按\"PC电源\"按钮启动工控机电脑",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image25.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  12,
+                                                                    "y":  35,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  509,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "VOC软件已登录、系统状态显示\"就绪\"，但传送带上电芯停在原地不动没有开始检测。要让设备进入自动检测模式，应按下哪个按钮？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "系统就绪但设备不运行，说明未按启动按钮。SOP规定在全自动VOC检测系统点击\"运行\"后，需按下设备面板中间的绿色启动按钮开始自动检测",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image25.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  48,
+                                                                    "y":  35,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  510,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "生产中传送带突然卡料，电芯被卡在设备内部，有损坏设备和产品的风险。需要立即切断设备动作进行紧急处理，应按下哪个按钮？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "SOP警示：设备运行中任何异常可按暂停，紧急情况应立即拍下最右边的红色急停/停止按钮，并通知设备技术员处理",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image25.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  86,
+                                                                    "y":  35,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  511,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "卡料故障已排除、电芯取出、设备内部确认无异物。现在需要恢复正常自动生产，应按下哪个按钮？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "故障排除后确认安全，按下中间绿色启动按钮，设备恢复自动运行",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image25.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  48,
+                                                                    "y":  35,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  512,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "下班停机时，设备已停止运行，接下来需要关闭工控机电脑（防止直接断电导致系统文件损坏），应按下哪个按钮？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "正常停机顺序：先按停止按钮停机→再按PC电源按钮关闭工控机电脑，最后才能关总电源",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image25.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  12,
+                                                                    "y":  35,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  513,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "开机自检时系统弹出报警\"视觉系统通讯失败\"，你判断需要检查相机连接。这台设备的视觉相机安装在哪个位置？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "工业相机安装在作业工位正上方（黑色柱状部件），俯拍工作台面进行视觉定位，通讯失败需检查相机连接线路",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image50.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  32,
+                                                                    "y":  8,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  514,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "贴胶上料时，吸嘴从料盘吸取电芯后需要搬运到检测位置进行视觉检测和加工。吸嘴取料后电芯会被放到哪个区域？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "相机正下方、料盘旁边的工作台面区域是吸嘴取料后放置电芯、进行视觉检测和加工的核心工位",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image50.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  50,
+                                                                    "y":  40,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  515,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "上料扫描失败的电芯会滞留在料盘中等待重新上料。等待被吸嘴吸取的待加工电芯放在哪个区域？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "工作台面下方的橙色方形料盘中整齐排列着待加工电芯，是吸嘴取料的起点位置",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image50.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  50,
+                                                                    "y":  65,
+                                                                    "radius":  25
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  516,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "生产过程中产品不良率突然升高，你怀疑相机镜头脏污导致定位偏差。需要清洁的相机镜头在哪个位置？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "工业相机镜头位于作业工位正上方（黑色柱状部件底部），镜头脏污会导致视觉定位偏差、不良率升高",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image50.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  32,
+                                                                    "y":  8,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  517,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "贴胶上料工序中，你检查完电芯（正极面朝上）外观合格后，需要将托盘放入传送带开始自动流转。托盘应放在哪个位置？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "应将托盘放入传送带入口端（图片上方），托盘从此处进入设备开始自动加工作业；SOP规定不可叠加、中槽口方向朝右",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image12.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  50,
+                                                                    "y":  12,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  518,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "上料前需要目检电芯方向和外观。SOP要求电芯正极面朝上、无异物无损伤，需要检查的电芯在哪个区域？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "橙色托盘（载具）中整齐排列的银色圆形物体就是纽扣电芯，上料前需检查其方向（正极面朝上）和外观",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image12.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  50,
+                                                                    "y":  50,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  519,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "焊接下料时机械手将合格品放入空托盘。SOP规定空托盘有方向要求（小尾巴朝下、两缺角朝内），这个专用载具是哪个？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "橙色方形托盘是装载纽扣电芯的专用载具，放置方向有严格要求：小尾巴朝下、两缺角朝内",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image12.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  50,
+                                                                    "y":  52,
+                                                                    "radius":  25
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  520,
+                      "sop_id":  13,
+                      "type":  "hotspot",
+                      "question":  "批量上料时，预装满电芯的来料托盘先放在传送带旁的暂存区等待上料。这个暂存来料托盘在哪个位置？",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "传送带右侧的黑色方形托盘里整齐排列着银色纽扣电芯，是批量来料的载具暂存区域",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image5.png",
+                                               "tolerance":  28,
+                                               "hotspots":  [
+                                                                {
+                                                                    "x":  78,
+                                                                    "y":  20,
+                                                                    "radius":  22
+                                                                }
+                                                            ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  521,
+                      "sop_id":  13,
+                      "type":  "sequence",
+                      "question":  "VOC测试工站早班开机：总电源已接通，请按正确顺序操作让设备进入自动检测状态（启动工控机→启动设备自动运行）",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "SOP开机顺序：总电源接通后①先按PC电源启动工控机，等待系统加载→②再按启动按钮让设备进入自动运行；顺序反了系统未就绪会报警",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image25.png",
+                                               "tolerance":  28,
+                                               "points":  [
+                                                              {
+                                                                  "x":  12,
+                                                                  "y":  35
+                                                              },
+                                                              {
+                                                                  "x":  48,
+                                                                  "y":  35
+                                                              }
+                                                          ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  522,
+                      "sop_id":  13,
+                      "type":  "sequence",
+                      "question":  "下班正常停机：设备正在自动运行，请按正确顺序操作（停止设备运行→关闭工控机电脑）",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "正常停机顺序：①先按红色停止按钮让设备停止运转→②再按PC电源关闭工控机；直接关总电源可能导致系统数据丢失",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image25.png",
+                                               "tolerance":  28,
+                                               "points":  [
+                                                              {
+                                                                  "x":  86,
+                                                                  "y":  35
+                                                              },
+                                                              {
+                                                                  "x":  12,
+                                                                  "y":  35
+                                                              }
+                                                          ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  523,
+                      "sop_id":  13,
+                      "type":  "sequence",
+                      "question":  "生产中传送带卡料，电芯被卡住。请按正确顺序处理（紧急停机→排除故障后恢复运行）",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "异常处理顺序：①第一时间按下红色急停按钮紧急停机，防止事故扩大→②故障排除确认安全后，按下绿色启动按钮恢复自动运行",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image25.png",
+                                               "tolerance":  28,
+                                               "points":  [
+                                                              {
+                                                                  "x":  86,
+                                                                  "y":  35
+                                                              },
+                                                              {
+                                                                  "x":  48,
+                                                                  "y":  35
+                                                              }
+                                                          ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  524,
+                      "sop_id":  13,
+                      "type":  "sequence",
+                      "question":  "单个电芯在工位上的检测流转：请按电芯从上料到加工检测的顺序点击（上料待检→视觉定位→加工检测）",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "作业流程：①电芯在橙色料盘中等待上料→②上方工业相机拍照定位电芯位置→③吸嘴搬运电芯到加工台面进行检测作业",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image50.png",
+                                               "tolerance":  28,
+                                               "points":  [
+                                                              {
+                                                                  "x":  50,
+                                                                  "y":  65
+                                                              },
+                                                              {
+                                                                  "x":  32,
+                                                                  "y":  8
+                                                              },
+                                                              {
+                                                                  "x":  50,
+                                                                  "y":  40
+                                                              }
+                                                          ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  525,
+                      "sop_id":  13,
+                      "type":  "sequence",
+                      "question":  "贴胶上料操作：你拿到一托盘电芯，请按SOP规定顺序操作（目检电芯方向外观→放入传送带入口开始流转）",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "SOP上料流程：①先目视检查电芯方向（正极面朝上）、外观有无异物→②确认无误后将托盘放入传送带入口，中槽口朝右、不可叠加",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image12.png",
+                                               "tolerance":  28,
+                                               "points":  [
+                                                              {
+                                                                  "x":  50,
+                                                                  "y":  50
+                                                              },
+                                                              {
+                                                                  "x":  50,
+                                                                  "y":  12
+                                                              }
+                                                          ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  526,
+                      "sop_id":  13,
+                      "type":  "sequence",
+                      "question":  "设备更换探针后重新启动生产的完整流程：请按正确顺序操作（启动工控机→启动设备自动运行）",
+                      "options":  [
+
+                                  ],
+                      "answer":  "",
+                      "explanation":  "探针更换后需重新启动设备：①按PC电源启动工控机→②系统就绪后按启动按钮恢复自动生产",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "image_url":  "/sop-docs/images/image25.png",
+                                               "tolerance":  28,
+                                               "points":  [
+                                                              {
+                                                                  "x":  12,
+                                                                  "y":  35
+                                                              },
+                                                              {
+                                                                  "x":  48,
+                                                                  "y":  35
+                                                              }
+                                                          ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  527,
+                      "sop_id":  13,
+                      "type":  "judge",
+                      "question":  "焊接上料时，电芯应负极面朝上放置。",
+                      "options":  [
+
+                                  ],
+                      "answer":  "正确",
+                      "explanation":  "SOP规定焊接上料取上一工站装满电芯（负极面朝上）的托盘并检查合格",
+                      "difficulty":  1,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  528,
+                      "sop_id":  13,
+                      "type":  "judge",
+                      "question":  "焊接下料放置空托盘时，托盘电芯槽小尾巴一面应朝下。",
+                      "options":  [
+
+                                  ],
+                      "answer":  "正确",
+                      "explanation":  "SOP规定：放置空托盘有方向要求，托盘电芯槽有小尾巴一面朝下，两缺角一面朝内",
+                      "difficulty":  2,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  529,
+                      "sop_id":  13,
+                      "type":  "judge",
+                      "question":  "贴胶作业中可以不戴手指套直接用手接触电池表面。",
+                      "options":  [
+
+                                  ],
+                      "answer":  "错误",
+                      "explanation":  "SOP明确规定全程作业中需佩戴手指套，不可与电池表面直接接触，防止脏污产品",
+                      "difficulty":  1,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  530,
+                      "sop_id":  13,
+                      "type":  "judge",
+                      "question":  "贴胶上料时电芯应正极面朝上。",
+                      "options":  [
+
+                                  ],
+                      "answer":  "正确",
+                      "explanation":  "SOP规定上料前查看电芯表面，需正极面朝上，若表面有异物需及时清理",
+                      "difficulty":  1,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  531,
+                      "sop_id":  13,
+                      "type":  "judge",
+                      "question":  "上料传输带上的托盘不可叠加放置。",
+                      "options":  [
+
+                                  ],
+                      "answer":  "正确",
+                      "explanation":  "SOP明确规定上料传输带上托盘不可叠加，托盘中槽口方向朝右",
+                      "difficulty":  2,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  532,
+                      "sop_id":  13,
+                      "type":  "judge",
+                      "question":  "成品外观检查合格后即可直接流入扫码作业，无需品质确认。",
+                      "options":  [
+
+                                  ],
+                      "answer":  "错误",
+                      "explanation":  "SOP规定外观检测合格后送检，待品质盖章签字确认合格后才可进行扫码作业",
+                      "difficulty":  2,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  533,
+                      "sop_id":  13,
+                      "type":  "judge",
+                      "question":  "贴胶下料时空托盘堆放高度不可超过7盘。",
+                      "options":  [
+
+                                  ],
+                      "answer":  "正确",
+                      "explanation":  "SOP规定上空托盘中槽口方向朝右，高度不可超过7盘",
+                      "difficulty":  2,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  534,
+                      "sop_id":  13,
+                      "type":  "judge",
+                      "question":  "包装时一箱共计装1000PCS产品。",
+                      "options":  [
+
+                                  ],
+                      "answer":  "错误",
+                      "explanation":  "SOP规定一盘100Pcs，一箱装21Pcs盘（顶部放空盘），一箱共计2000Pcs产品",
+                      "difficulty":  2,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  535,
+                      "sop_id":  13,
+                      "type":  "single",
+                      "question":  "PACK二维码中代表X2097机型的工程代码是？",
+                      "options":  [
+                                      "H9M",
+                                      "0GMW",
+                                      "0000",
+                                      "37"
+                                  ],
+                      "answer":  "B",
+                      "explanation":  "二维码\"H9M 1 37 1 0000 0GMW C X\"中，0GMW是工程代码，代表X2097机型",
+                      "difficulty":  2,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  536,
+                      "sop_id":  13,
+                      "type":  "single",
+                      "question":  "X2097 PACK规定的OCV电压合格范围是？",
+                      "options":  [
+                                      "3.50V-3.65V",
+                                      "3.73V-3.78V",
+                                      "3.80V-3.95V",
+                                      "4.00V以上"
+                                  ],
+                      "answer":  "B",
+                      "explanation":  "SOP设备参数规定PACK OCV为3.73V-3.78V",
+                      "difficulty":  2,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  537,
+                      "sop_id":  13,
+                      "type":  "single",
+                      "question":  "贴胶下料工站探针寿命设置为多少次？",
+                      "options":  [
+                                      "1万次",
+                                      "5万次",
+                                      "10万次",
+                                      "50万次"
+                                  ],
+                      "answer":  "C",
+                      "explanation":  "SOP规定探针寿命设置为10万次，超过寿命设备会报警，需技术员更换",
+                      "difficulty":  2,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  538,
+                      "sop_id":  13,
+                      "type":  "single",
+                      "question":  "扫码工站每完成多少盘产品自动生成箱码？",
+                      "options":  [
+                                      "10盘",
+                                      "20盘",
+                                      "30盘",
+                                      "50盘"
+                                  ],
+                      "answer":  "B",
+                      "explanation":  "SOP规定每完成20盘产品检测，系统自动生成箱码并打印",
+                      "difficulty":  2,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  539,
+                      "sop_id":  13,
+                      "type":  "single",
+                      "question":  "成品外观检查吸塑盘每盘可摆放多少PCS产品？",
+                      "options":  [
+                                      "50PCS",
+                                      "100PCS",
+                                      "200PCS",
+                                      "500PCS"
+                                  ],
+                      "answer":  "B",
+                      "explanation":  "SOP规定产品负极朝上放入吸塑盘，每盘可摆放100PCS，一箱装21盘共计2000PCS",
+                      "difficulty":  2,
+                      "interactive_data":  null,
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  540,
+                      "sop_id":  13,
+                      "type":  "match",
+                      "question":  "请将工站编号与工站名称正确配对",
+                      "options":  [
+
+                                  ],
+                      "answer":  "0-2,1-5,2-0,3-4,4-1,5-3",
+                      "explanation":  "OP01=焊接上料，OP02=焊接下料，OP03=VOC测试，OP04=贴胶上料，OP05=贴胶下料，OP08=包装",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "leftItems":  [
+                                                                 "OP01",
+                                                                 "OP02",
+                                                                 "OP03",
+                                                                 "OP04",
+                                                                 "OP05",
+                                                                 "OP08"
+                                                             ],
+                                               "rightItems":  [
+                                                                  "VOC测试",
+                                                                  "贴胶下料",
+                                                                  "焊接上料",
+                                                                  "包装",
+                                                                  "贴胶上料",
+                                                                  "焊接下料"
+                                                              ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  541,
+                      "sop_id":  13,
+                      "type":  "match",
+                      "question":  "请将包装物料与每箱用量正确配对",
+                      "options":  [
+
+                                  ],
+                      "answer":  "0-1,1-2,2-0,3-4,4-3",
+                      "explanation":  "SOP包装规定：吸塑21Pcs（顶部1空盘）、平卡2Pcs、塑胶袋1Pcs、泡棉3Pcs、干燥剂2Pcs",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "leftItems":  [
+                                                                 "吸塑(BXS.0016700)",
+                                                                 "平卡(BKZ.0028901)",
+                                                                 "塑胶袋(BSL.0006500)",
+                                                                 "泡棉(BPM.0003500)",
+                                                                 "干燥剂(XPD.0000200)"
+                                                             ],
+                                               "rightItems":  [
+                                                                  "1Pcs",
+                                                                  "21Pcs",
+                                                                  "2Pcs（平卡）",
+                                                                  "2Pcs（干燥剂）",
+                                                                  "3Pcs"
+                                                              ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  542,
+                      "sop_id":  13,
+                      "type":  "match",
+                      "question":  "请将二维码各段与其含义配对（格式：H9M 1 37 1 0000 0GMW C X）",
+                      "options":  [
+
+                                  ],
+                      "answer":  "0-4,1-1,2-2,3-5,4-0,5-3",
+                      "explanation":  "H9M=供应商代码，1=年份，37=周期(周)，0000=序列号，0GMW=工程代码(X2097)，C=版本号",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "leftItems":  [
+                                                                 "H9M",
+                                                                 "1（第二段）",
+                                                                 "37（第三段）",
+                                                                 "0000",
+                                                                 "0GMW",
+                                                                 "C"
+                                                             ],
+                                               "rightItems":  [
+                                                                  "工程代码(X2097)",
+                                                                  "年份",
+                                                                  "周期(周)",
+                                                                  "版本号",
+                                                                  "供应商代码",
+                                                                  "序列号"
+                                                              ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  543,
+                      "sop_id":  13,
+                      "type":  "match",
+                      "question":  "请将托盘方向要求与对应工站配对",
+                      "options":  [
+
+                                  ],
+                      "answer":  "0-2,1-0,2-3,3-1",
+                      "explanation":  "焊接下料：小尾巴朝下、两缺角朝内；贴胶上料：中槽口朝右、不可叠加；贴胶下料空托盘：中槽口朝右、≤7盘；外观检查：负极朝上、每盘100PCS",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "leftItems":  [
+                                                                 "焊接下料空托盘",
+                                                                 "贴胶上料托盘",
+                                                                 "贴胶下料空托盘",
+                                                                 "外观检查吸塑盘"
+                                                             ],
+                                               "rightItems":  [
+                                                                  "中槽口朝右，不可叠加",
+                                                                  "负极朝上，每盘100PCS",
+                                                                  "小尾巴朝下，两缺角朝内",
+                                                                  "中槽口朝右，不超7盘"
+                                                              ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  544,
+                      "sop_id":  13,
+                      "type":  "match",
+                      "question":  "请将设备参数与合格范围配对",
+                      "options":  [
+
+                                  ],
+                      "answer":  "0-2,1-0,2-1",
+                      "explanation":  "PACK OCV=3.73V-3.78V，PACK内阻=250mΩ-380mΩ，探针寿命=10万次",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "leftItems":  [
+                                                                 "PACK OCV电压",
+                                                                 "PACK内阻",
+                                                                 "探针寿命"
+                                                             ],
+                                               "rightItems":  [
+                                                                  "250mΩ-380mΩ",
+                                                                  "10万次",
+                                                                  "3.73V-3.78V"
+                                                              ]
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  545,
+                      "sop_id":  13,
+                      "type":  "scenario",
+                      "question":  "VOC设备自动运行中突然传出异常咔咔声，正确做法是？",
+                      "options":  [
+                                      "继续运行观察",
+                                      "立即按下急停/停止按钮，通知设备技术员",
+                                      "直接打开设备盖",
+                                      "当作没听到"
+                                  ],
+                      "answer":  "B",
+                      "explanation":  "SOP警示：设备运行中任何异常可按暂停，紧急情况拍下急停按钮，并通知设备技术员处理",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "scenario":  "VOC设备正在检测电芯，传送带处突然传出\"咔咔\"异响，设备仍在运转。",
+                                               "avatar":  "⚠️"
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  546,
+                      "sop_id":  13,
+                      "type":  "scenario",
+                      "question":  "贴胶上料发现电芯负极朝上（放反），正确处理是？",
+                      "options":  [
+                                      "等设备自己处理",
+                                      "立即停机纠正为正极面朝上再继续",
+                                      "运行中伸手进去纠正",
+                                      "倒出全部重放"
+                                  ],
+                      "answer":  "B",
+                      "explanation":  "SOP规定贴胶上料电芯需正极面朝上，发现放反应停机纠正；设备运行中严禁伸手进入运动区域",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "scenario":  "你准备上料时发现托盘中一颗电芯是负极朝上，其他都是正极朝上。",
+                                               "avatar":  "🔋"
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  547,
+                      "sop_id":  13,
+                      "type":  "scenario",
+                      "question":  "扫码测试显示NG，不良原因为\"重码\"，应如何处理？",
+                      "options":  [
+                                      "当良品流入下工序",
+                                      "挑出贴不良标签放入不良盒等待分析",
+                                      "反复重扫直到通过",
+                                      "擦掉二维码"
+                                  ],
+                      "answer":  "B",
+                      "explanation":  "SOP规定NG品（重码/周期不符/长度不一）需挑出贴不良标签放入不良盒等待分析",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "scenario":  "扫码完成后界面显示1颗电芯NG，原因\"重码\"。",
+                                               "avatar":  "📱"
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  548,
+                      "sop_id":  13,
+                      "type":  "scenario",
+                      "question":  "外观检查发现PACK贴胶有气泡、不平整，应如何处理？",
+                      "options":  [
+                                      "直接放入合格品盘",
+                                      "挑出作为不良品，不流入下工序",
+                                      "用手按平气泡继续使用",
+                                      "自己撕掉重贴"
+                                  ],
+                      "answer":  "B",
+                      "explanation":  "SOP要求贴胶贴紧平整、居中、无气泡脏污，不合格品需挑出处理，不可流入下一工序",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "scenario":  "外观检查时发现一颗PACK贴胶角落有气泡且贴歪。",
+                                               "avatar":  "🔍"
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  549,
+                      "sop_id":  13,
+                      "type":  "scenario",
+                      "question":  "探针寿命报警（超10万次），作业员应如何处置？",
+                      "options":  [
+                                      "自己更换探针",
+                                      "复位清零继续使用",
+                                      "通知生产/设备技术员更换，更换后清零复位启动",
+                                      "无视继续生产"
+                                  ],
+                      "answer":  "C",
+                      "explanation":  "SOP明确只有生产/工程技术员、设备工程师可以更换探针，更换后清零计数再复位启动",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "scenario":  "设备报警\"探针寿命已达上限\"，当前次数100023次超过10万次设置。",
+                                               "avatar":  "🔔"
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  550,
+                      "sop_id":  13,
+                      "type":  "scenario",
+                      "question":  "VOC人工抽检完成后恢复自动生产的正确操作是？",
+                      "options":  [
+                                      "直接按启动",
+                                      "将工作状态切换回自动，复位启动后产品从绿色履带流出",
+                                      "关闭电源重启",
+                                      "按PC电源重启"
+                                  ],
+                      "answer":  "B",
+                      "explanation":  "SOP规定抽检完成后将工作状态切换成自动，复位启动后产品由绿色履带流出",
+                      "difficulty":  3,
+                      "interactive_data":  {
+                                               "scenario":  "VOC手动抽检完成，你已长按保存了OK下料位参数，需恢复正常生产。",
+                                               "avatar":  "🔧"
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  551,
+                      "sop_id":  13,
+                      "type":  "scenario",
+                      "question":  "首件生产时对PACK二维码的要求是？",
+                      "options":  [
+                                      "不用检查扫码自动识别",
+                                      "需品质确认二维码编码符合要求（工程代码0GMW代表X2097），发现错误及时更正",
+                                      "自己看一眼即可",
+                                      "只扫码不上报"
+                                  ],
+                      "answer":  "B",
+                      "explanation":  "SOP规定每次上线首件需品质确认二维码编码符合要求，特别是工程代码0GMW代表X2097",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "scenario":  "换班后刚开机生产第一盘产品，准备开始贴胶上料。",
+                                               "avatar":  "✅"
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  },
+                  {
+                      "id":  552,
+                      "sop_id":  13,
+                      "type":  "scenario",
+                      "question":  "包装时每箱应装多少PCS产品？",
+                      "options":  [
+                                      "1000PCS",
+                                      "2000PCS（21个吸塑盘，每盘100PCS，顶部放空盘）",
+                                      "越多越好装满为止",
+                                      "1500PCS"
+                                  ],
+                      "answer":  "B",
+                      "explanation":  "SOP明确规定一盘100Pcs，一箱21Pcs盘（顶部放空盘），共计2000Pcs产品",
+                      "difficulty":  2,
+                      "interactive_data":  {
+                                               "scenario":  "你在包装工位装箱，已放19盘(1900PCS)，差1盘达到规定数量。",
+                                               "avatar":  "📦"
+                                           },
+                      "created_at":  "2026-07-07 00:58:50"
+                  }
+              ],
+    "Count":  47
+}
